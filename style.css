@@ -21,6 +21,14 @@ body {
 }
 
 
+#menu {
+   display: none;
+   background: none;
+   border: none;
+   font-size: 25px;
+   cursor: pointer;
+}
+
 
 /* Navigation */
 
@@ -43,4 +51,29 @@ nav {
 nav a {
    color: black;
    text-decoration: none;
+}
+
+/* About me */
+
+
+#about {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 60px;
+   padding: 70px 10%;
+   background-color: #fce8ef;
+}
+
+
+.photo {
+   width: 180px;
+   height: 200px;
+   background-color: white;
+   border: 1px solid black;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   transform: rotate(-5deg);
+   flex-shrink: 0;
 }
