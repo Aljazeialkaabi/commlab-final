@@ -77,3 +77,83 @@ nav a {
    transform: rotate(-5deg);
    flex-shrink: 0;
 }
+
+.bio {
+   max-width: 450px;
+}
+
+
+
+
+/* Homepage text and explore button*/
+
+
+
+
+h1 {
+  font-size: 40px;
+}
+
+
+
+
+.explore {
+  display: inline-block;
+  background-color: #f4b7cb;
+  color: black;
+  text-decoration: none;
+  padding: 12px 35px;
+  margin-top: 20px;
+}
+
+
+
+
+/* Film strip */
+
+
+.film-strip {
+   width: 100%;
+   margin-bottom: 40px;
+}
+
+
+#film {
+   display: block;
+   width: 100%;
+   height: auto;
+   overflow: visible;
+}
+
+
+#film-background {
+   fill: #292929;
+}
+
+
+.project-frame {
+   fill: #f9dce5;
+   cursor: pointer;
+   transition: fill 0.3s;
+}
+
+
+.project-frame:hover {
+   fill: #f4b7cb;
+}
+
+
+.film-hole {
+   fill: #fffaf7;
+}
+
+
+.project-label {
+   fill: #292929;
+   font-family: Arial, sans-serif;
+   font-size: 20px;
+   text-anchor: middle;
+   dominant-baseline: middle;
+   pointer-events: none;
+}
+
