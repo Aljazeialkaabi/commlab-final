@@ -108,6 +108,7 @@ h2 {
     border: 1px solid black;
 }
 
+
 /* Page transition */
 
 .project {
@@ -123,6 +124,7 @@ h2 {
         opacity: 1;
     }
 }
+
 
 /* Mobile version */
 
@@ -175,4 +177,8 @@ h2 {
         text-align: center;
         align-items: center;
     }
+}
+
+* {
+    cursor: url("assets/camera.png") 16 18, auto !important;
 }

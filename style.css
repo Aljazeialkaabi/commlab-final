@@ -223,6 +223,7 @@ button {
 }
 
 
+
 /* Mobile version */
 
 @media (max-width: 600px) {
@@ -299,4 +300,8 @@ p {
     margin-top: 0;
     font-size: 14px;
     }
+}
+
+* {
+    cursor: url("assets/camera.png") 16 18, auto !important;
 }
