@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    background-color: #fffaf7;
+    color: #292929;
+    font-family: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+}
+
+a {
+    color: #292929;
+    text-decoration: none;
+}
+
+/* Project introduction */
+
+.project {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 5%;
+}
+
+.project-number {
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-size: 50px;
+    margin-top: 15px;
+}
+
+/* Project description */
+
+.description {
+    margin-top: 40px;
+    max-width: 700px;
+}
+
+.description p {
+    line-height: 1.7;
+}
+
+.visit {
+    display: inline-block;
+    background-color: #f4b7cb;
+    padding: 15px 30px;
+    margin-top: 15px;
+    border: 1px solid black;
+}
+
+.visit:hover {
+    background-color: #f9dce5;
+}
+
+/* Bottom navigation */
+
+.project-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid black;
+}
+
+/* Mobile version */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .project {
+        padding: 35px 6%;
+    }
+
+    nav h2 {
+        font-size: 18px;
+    }
+
+    .film-frame {
+        padding: 15px 8px;
+    }
+}
