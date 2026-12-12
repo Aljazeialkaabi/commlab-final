@@ -2,7 +2,9 @@ body {
     margin: 0;
     background-color: #fffaf7;
     color: #292929;
-    font-family: Arial, sans-serif;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 500;
     box-sizing: border-box;
 }
 
@@ -42,10 +44,17 @@ a {
 }
 
 h1 {
-    font-family: Georgia, serif;
+    font-family: 'Cormorant Garamond', serif;
     font-size: 65px;
-    font-weight: normal;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1;
     margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: 600;
 }
 
 /* Project description */
@@ -87,9 +96,6 @@ h1 {
     gap: 40px;
 }
 
-.description {
-    flex: 1;
-}
 
 .project-image {
     width: 45%;
@@ -112,7 +118,11 @@ h1 {
     }
 
     h1 {
-        font-size: 32px;
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 26px;
     }
 
     .project-number {
@@ -129,73 +139,18 @@ h1 {
         margin-top: 0;
     }
 
+    .description p {
+        font-size: 18px;
+    }
+
     .project-image {
         width: 100%;
     }
 
     .project-navigation {
         gap: 15px;
-        font-size: 12px;
+        font-size: 16px;
         text-align: center;
         align-items: center;
-    }
-}
-
-/* Mobile version */
-
-@media (max-width: 600px) {
-
-    nav {
-        flex-wrap: wrap;
-    }
-
-    #menu {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        flex-direction: column;
-        width: 100%;
-        padding: 20px 0;
-        gap: 15px;
-    }
-
-    .nav-links.active {
-        display: flex;
-    }
-
-    .hero {
-        padding: 60px 5% 50px;
-    }
-
-    h1 {
-        font-size: 30px;
-    }
-
-    .film-strip {
-        margin-bottom: 20px;
-        overflow-x: auto;
-    }
-
-    #film {
-        width: 900px;
-        max-width: none;
-    }
-
-    .project-label {
-        font-size: 24px;
-    }
-
-    #about {
-        flex-direction: column;
-        text-align: center;
-        gap: 30px;
-        padding: 50px 8%;
-    }
-
-    .photo {
-        width: 150px;
-        height: 180px;
     }
 }
