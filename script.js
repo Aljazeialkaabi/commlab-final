@@ -1,4 +1,5 @@
-
+let shutter = new Audio("assets/shutter.mp3");
+shutter.volume = 0.4;
 let svgNS = "http://www.w3.org/2000/svg";
 
 let background = document.getElementById("film-background");
@@ -32,8 +33,16 @@ for (let i = 0; i < 4; i++) {
 
 
     // making ach project clickable
-    frame.addEventListener("click", function () {
-    window.location.href = projectLinks[i];
+   frame.addEventListener("click", function() {
+
+    shutter.play().catch(function() {});
+
+    document.getElementById("flash").classList.add("active");
+
+    setTimeout(function() {
+        window.location.href = projectLinks[i];
+    }, 300);
+
 });
 
 

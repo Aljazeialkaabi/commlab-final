@@ -222,7 +222,19 @@ button {
     margin-bottom: 25px;
 }
 
+.flash {
+    position: fixed;
+    inset: 0;
+    background-color: white;
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+}
 
+.flash.active {
+    opacity: 1;
+}
 
 /* Mobile version */
 
