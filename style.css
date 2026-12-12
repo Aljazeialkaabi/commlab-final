@@ -2,7 +2,9 @@ body {
    margin: 0;
    background-color: #fffaf7;
    color: #292929;
-   font-family: Arial, sans-serif;
+   font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 500;
 }
 
 
@@ -100,10 +102,18 @@ nav a {
 
 
 h1 {
-  font-size: 40px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 75px;
+    font-weight: 500;
+    font-style: italic;
+    margin-bottom: 10px;
 }
 
-
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 500;
+}
 
 
 .explore {
@@ -159,11 +169,32 @@ h1 {
 
 .project-label {
    fill: #292929;
-   font-family: Arial, sans-serif;
-   font-size: 20px;
+   font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 600;
    text-anchor: middle;
    dominant-baseline: middle;
    pointer-events: none;
+}
+
+.instruction {
+    font-size: 13px;
+    color: #777;
+    font-style: italic;
+    margin-top: -20px;
+    margin-bottom: 30px;
+}
+
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+button {
+    font-family: 'Cormorant Garamond', serif;
 }
 
 /* Mobile version */
@@ -195,7 +226,21 @@ h1 {
     }
 
     h1 {
-        font-size: 30px;
+    font-size: 44px;
+    line-height: 1.1;
+    }
+
+    h2 {
+    font-size: 32px;
+    }
+
+nav h2 {
+    font-size: 28px;
+    }
+
+p {
+    font-size: 18px;
+    line-height: 1.5;
     }
 
     .film-strip {
@@ -222,5 +267,10 @@ h1 {
     .photo {
         width: 150px;
         height: 180px;
+    }
+
+    .instruction {
+    margin-top: 0;
+    font-size: 14px;
     }
 }
