@@ -140,3 +140,62 @@ h1 {
         align-items: center;
     }
 }
+
+/* Mobile version */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    #menu {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 0;
+        gap: 15px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        padding: 60px 5% 50px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .film-strip {
+        margin-bottom: 20px;
+        overflow-x: auto;
+    }
+
+    #film {
+        width: 900px;
+        max-width: none;
+    }
+
+    .project-label {
+        font-size: 24px;
+    }
+
+    #about {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 50px 8%;
+    }
+
+    .photo {
+        width: 150px;
+        height: 180px;
+    }
+}
