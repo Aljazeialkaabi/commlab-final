@@ -1,6 +1,6 @@
 body {
    margin: 0;
-   background-color: #fffaf7;
+   background-color: #F5F0ED;
    color: #292929;
    font-family: 'Cormorant Garamond', serif;
     font-size: 20px;
@@ -18,7 +18,7 @@ body {
 
 .hero {
    text-align: center;
-   padding: 100px 5% 60px;
+   padding: 30px 5% 40px;
    overflow: hidden;
 }
 
@@ -55,6 +55,10 @@ nav a {
    text-decoration: none;
 }
 
+nav a:hover {
+    color: #b65c7a;
+}
+
 /* About me */
 
 
@@ -78,6 +82,10 @@ nav a {
     box-shadow: 5px 5px 0 #e0bdc9;
     text-align: center;
     transition: transform 0.4s;
+}
+
+.photo:hover {
+    transform: rotate(0deg) scale(1.05);
 }
 
 .bio {
@@ -126,6 +134,13 @@ h1 {
   text-decoration: none;
   padding: 12px 35px;
   margin-top: 20px;
+  transition: 0.3s;
+  
+}
+
+.explore:hover {
+    background-color: #292929;
+    color: #fffaf7;
 }
 
 
@@ -181,7 +196,7 @@ h1 {
 }
 
 .instruction {
-    font-size: 13px;
+    font-size: 20px;
     color: #777;
     font-style: italic;
     margin-top: -20px;
@@ -199,6 +214,14 @@ h2 {
 button {
     font-family: 'Cormorant Garamond', serif;
 }
+
+
+.semester {
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
 
 /* Mobile version */
 
