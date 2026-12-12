@@ -7,6 +7,14 @@ let holeGroup = document.getElementById("film-holes");
 
 let projects = ["Website", "Comic", "Sound", "Video"];
 
+// navigation for ecah of my pages
+let projectLinks = [
+    "website.html",
+    "comic.html",
+    "sound.html",
+    "video.html"
+];
+
 let frames = [];
 let labels = [];
 let holes = [];
@@ -21,6 +29,13 @@ for (let i = 0; i < 4; i++) {
     frame.setAttribute("class", "project-frame");
     frameGroup.appendChild(frame);
     frames.push(frame);
+
+
+    // making ach project clickable
+    frame.addEventListener("click", function () {
+    window.location.href = projectLinks[i];
+});
+
 
     let label = document.createElementNS(svgNS, "text");
     label.setAttribute("class", "project-label");
