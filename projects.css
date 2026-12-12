@@ -76,7 +76,7 @@ h2 {
 
 .visit {
     display: inline-block;
-    background-color: #f4b7cb;
+    background-color: #f7d2d2;
     padding: 15px 30px;
     margin-top: 15px;
     border: 1px solid black;
@@ -179,6 +179,6 @@ h2 {
     }
 }
 
-* {
-    cursor: url("assets/camera.png") 16 18, auto !important;
+html, body, a, button, img {
+    cursor: url("./assets/camera.png") 16 18, auto !important;
 }
