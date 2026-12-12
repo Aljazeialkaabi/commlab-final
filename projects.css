@@ -100,19 +100,43 @@ h1 {
 
 @media (max-width: 600px) {
 
-    h1 {
-        font-size: 32px;
+    body {
+        background-image: none;
+        background-color: #f9dce5;
+        border-top: 25px solid #292929;
+        border-bottom: 25px solid #292929;
     }
 
     .project {
         padding: 35px 6%;
     }
 
-    nav h2 {
-        font-size: 18px;
+    h1 {
+        font-size: 32px;
     }
 
-    .film-frame {
-        padding: 15px 8px;
+    .project-number {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .project-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .description {
+        margin-top: 0;
+    }
+
+    .project-image {
+        width: 100%;
+    }
+
+    .project-navigation {
+        gap: 15px;
+        font-size: 12px;
+        text-align: center;
+        align-items: center;
     }
 }
