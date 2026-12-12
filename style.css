@@ -200,10 +200,16 @@ h1 {
 
     .film-strip {
         margin-bottom: 20px;
+        overflow-x: auto;
+    }
+
+    #film {
+        width: 900px;
+        max-width: none;
     }
 
     .project-label {
-        font-size: 30px;
+        font-size: 24px;
     }
 
     #about {
