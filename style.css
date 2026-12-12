@@ -302,6 +302,6 @@ p {
     }
 }
 
-* {
-    cursor: url("assets/camera.png") 16 18, auto !important;
+html, body, a, button, img {
+    cursor: url("./assets/camera.png") 16 18, auto !important;
 }
