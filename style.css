@@ -305,8 +305,22 @@ p {
 
     .photo {
         width: 150px;
-        height: 180px;
-    }
+        height: auto;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+}
+
+.photo span {
+    font-size: 18px;
+}
+
+.bio h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
 
     .instruction {
     margin-top: 0;
