@@ -81,6 +81,21 @@ h1 {
     border-top: 1px solid black;
 }
 
+.project-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.description {
+    flex: 1;
+}
+
+.project-image {
+    width: 45%;
+    border: 1px solid black;
+}
+
 /* Mobile version */
 
 @media (max-width: 600px) {
