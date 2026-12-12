@@ -69,15 +69,15 @@ nav a {
 
 
 .photo {
-   width: 180px;
-   height: 200px;
-   background-color: white;
-   border: 1px solid black;
-   display: flex;
-   align-items: center;
-   justify-content: center;
-   transform: rotate(-5deg);
-   flex-shrink: 0;
+   width: 230px;
+    padding: 12px;
+    background-color: #fffaf7;
+    border: 1px solid #292929;
+    transform: rotate(-5deg);
+    flex-shrink: 0;
+    box-shadow: 5px 5px 0 #e0bdc9;
+    text-align: center;
+    transition: transform 0.4s;
 }
 
 .bio {
@@ -86,8 +86,16 @@ nav a {
 
 .photo img {
     width: 100%;
-    height: 100%;
+    height: 240px;
     object-fit: cover;
+    display: block;
+}
+
+.photo span {
+    display: block;
+    font-style: italic;
+    font-size: 22px;
+    padding: 10px 0 5px;
 }
 
 .bio p {
@@ -109,11 +117,6 @@ h1 {
     margin-bottom: 10px;
 }
 
-h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 35px;
-    font-weight: 500;
-}
 
 
 .explore {
